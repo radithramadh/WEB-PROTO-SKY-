@@ -1,8 +1,0 @@
-version: 3
-agent:
-  authtoken: 3JzHM1KBEAb8aikSvDeelzsMuFZ_2YnJJQj7jfu3HK6CTkf2T
-endpoints:
-  - name: your_endpoint_name
-    url: https://neurosis-stamp-theater.ngrok-free.dev
-    upstream:
-      url: 8000

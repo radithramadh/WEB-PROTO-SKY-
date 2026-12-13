@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Portal Usul Satyalancana Karya Satya 2026
 
 The frontend is a modern React application powered by Vite, featuring live forms, real-time draft autosaving, official DRH DOCX document preview & generation, and an administrative review dashboard. The backend is an Express 5 API with server-side roles, validation, audit logging, rate limiting, DRH DOCX generation, and MongoDB persistence.
@@ -69,6 +68,3 @@ The test suite validates:
 2. Build `frontend/` (`npm.cmd run build`) and serve static production assets.
 3. Set `NODE_ENV=production`, `JWT_SECRET`, `FRONTEND_ORIGIN`, and `MONGODB_URI`.
 4. Configure backups for the MongoDB database and monitor `/healthz`.
-=======
-# WEB-PROTO-SKY-
->>>>>>> f6ba8ccfdc20adc5fdd6da0347066668e22268c9
