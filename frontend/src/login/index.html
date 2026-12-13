@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masuk — Usul Satyalancana Karya Satya 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+<div id="roleGate">
+  <div class="gate-card">
+    <div class="gate-mark">ATR</div>
+    <h1>Usul Satyalancana Karya Satya 2026</h1>
+    <p>Pilih peran untuk membuka formulir usulan atau mengelola data pengajuan.</p>
+    <form class="login-form" id="loginForm">
+      <label for="loginRole">Peran</label>
+      <select id="loginRole" name="role" required>
+        <option value="pengaju">Pengaju</option>
+        <option value="admin">Admin</option>
+      </select>
+      <button class="btn btn-gold" type="submit" id="loginButton">Masuk sebagai peran ini</button>
+      <p class="login-error" id="loginError" role="alert"></p>
+    </form>
+    <p class="gate-fine">Akses admin tetap ditentukan oleh peran akun di server.</p>
+  </div>
+</div>
+<script src="login.js"></script>
+</body>
+</html>

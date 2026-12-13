@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panel Admin — Satyalancana Karya Satya 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="dash-header">
+  <div class="dash-header-inner">
+    <div>
+      <h1>Panel Admin — Satyalancana 2026</h1>
+      <div class="dash-sub">Daftar pengaju yang menyimpan atau mengirim data</div>
+    </div>
+    <button class="switch-role" id="switchToGate">Ganti peran ↩</button>
+  </div>
+</div>
+
+<div class="dash-wrap">
+  <div class="stat-grid" id="statGrid">
+    <div class="stat-card"><div class="num" id="statTotal">0</div><div class="lbl">Total tercatat</div></div>
+    <div class="stat-card"><div class="num" id="statSubmitted">0</div><div class="lbl">Terkirim</div></div>
+    <div class="stat-card"><div class="num" id="statDraft">0</div><div class="lbl">Masih draf</div></div>
+    <div class="stat-card"><div class="num" id="stat10">0</div><div class="lbl">Usulan 10 tahun</div></div>
+    <div class="stat-card"><div class="num" id="stat20">0</div><div class="lbl">Usulan 20 tahun</div></div>
+    <div class="stat-card"><div class="num" id="stat30">0</div><div class="lbl">Usulan 30 tahun</div></div>
+  </div>
+
+  <div class="admin-toolbar">
+    <input type="text" id="adminSearch" placeholder="Cari nama atau NIP...">
+    <select id="adminFilterJenis">
+      <option value="">Semua jenis usulan</option>
+      <option value="10">10 tahun</option>
+      <option value="20">20 tahun</option>
+      <option value="30">30 tahun</option>
+    </select>
+    <select id="adminFilterStatus">
+      <option value="">Semua status</option>
+      <option value="submitted">Terkirim</option>
+      <option value="draft">Draf</option>
+    </select>
+    <button type="button" class="btn btn-outline btn-sm" id="btnExportCsv">Unduh CSV</button>
+  </div>
+
+  <div id="adminEmpty" class="admin-empty" style="display:none;">Belum ada pengaju yang tercatat.</div>
+  <div id="adminTableWrap" style="overflow-x:auto;">
+    <table class="admin-table" id="adminTable">
+      <thead>
+        <tr>
+          <th>Nama diusulkan</th>
+          <th>NIP</th>
+          <th>Jabatan terakhir</th>
+          <th>Golongan ruang</th>
+          <th>Status</th>
+          <th>Diperbarui</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="adminTableBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<script src="../shared/capabilities.js"></script>
+<script src="../shared/summary.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

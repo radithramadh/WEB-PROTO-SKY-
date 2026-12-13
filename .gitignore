@@ -1,0 +1,9 @@
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/data.sqlite
+backend/data.sqlite-shm
+backend/data.sqlite-wal
+backend/node_modules/
+backend/uploads/
+node_modules/

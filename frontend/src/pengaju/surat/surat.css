@@ -1,0 +1,49 @@
+.letter-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px;}
+.letter-card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:20px; display:flex; flex-direction:column; gap:10px; transition:box-shadow .2s ease, transform .2s ease;}
+.letter-card:hover{box-shadow:0 14px 30px rgba(8,26,76,0.09); transform:translateY(-2px);}
+.letter-card h3{margin:0; font-size:14.5px; color:var(--navy);}
+.letter-card p{margin:0; font-size:12.8px; color:#5A6478; line-height:1.5; flex:1;}
+.letter-preview-layout{display:grid; grid-template-columns:280px minmax(0,1fr); align-items:start; gap:24px;}
+.letter-options{display:flex; flex-direction:column; min-width:0;}
+.letter-option{display:flex; width:100%; flex-direction:column; gap:6px; padding:14px 16px; border:0; border-right:3px solid transparent; background:transparent; color:var(--navy); text-align:left; cursor:pointer; font:inherit;}
+.letter-option.active{border-right-color:var(--gold); background:#fff;}
+.letter-option-title{font-weight:600; line-height:1.35;}
+.letter-option-desc{overflow:hidden; color:var(--ink-muted); font-size:13px; line-height:1.4; text-overflow:ellipsis; white-space:nowrap;}
+.letter-option:focus-visible{outline:3px solid var(--gold); outline-offset:2px;}
+.letter-preview-panel{min-width:0;}
+.letter-preview-panel .letter-note{margin:0 0 12px;}
+.letter-preview-panel .letter-paper{min-width:0; overflow-wrap:anywhere; box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.letter-preview-panel .modal-actions{padding:14px 0 0;}
+@media(max-width:860px){
+  .letter-preview-layout{grid-template-columns:minmax(0,1fr); gap:16px;}
+  .letter-options{flex-direction:row; max-width:100%; overflow-x:auto; overscroll-behavior-x:contain; scrollbar-width:none;}
+  .letter-options::-webkit-scrollbar{display:none;}
+  .letter-option{flex:0 0 220px; border-right:0; border-bottom:3px solid transparent;}
+  .letter-option.active{border-right-color:transparent; border-bottom-color:var(--gold);}
+  .letter-option-desc{display:none;}
+  .letter-paper{padding:20px 18px; overflow-wrap:anywhere;}
+  .letter-paper table{width:100%; table-layout:fixed;}
+}
+.modal-overlay{
+  position:fixed; inset:0; background:rgba(8,26,76,0.55); display:none; align-items:flex-start; justify-content:center;
+  padding:28px 16px; overflow-y:auto; z-index:100;
+}
+.modal-overlay.open{display:flex;}
+.modal-box{background:#fff; border-radius:18px; max-width:680px; width:100%; padding:0; box-shadow:0 24px 64px rgba(0,0,0,0.32);}
+.modal-head{display:flex; align-items:center; justify-content:space-between; padding:16px 22px; border-bottom:1px solid var(--line);}
+.modal-head h3{margin:0; font-size:15.5px; color:var(--navy);}
+.modal-close{background:none; border:none; font-size:24px; cursor:pointer; color:#536074; line-height:1; min-width:44px; min-height:44px;}
+.letter-paper{padding:30px 34px; font-family:'Newsreader', Georgia, serif; font-size:14px; line-height:1.75; color:#1B2430;}
+.letter-paper .lp-kop{text-align:center; border-bottom:2px solid var(--ink); padding-bottom:12px; margin-bottom:20px;}
+.letter-paper .lp-kop .k1{font-weight:700; font-size:14px; letter-spacing:.01em;}
+.letter-paper .lp-kop .k2{font-size:12px; font-family:'IBM Plex Sans', sans-serif; color:#5A6478;}
+.letter-paper .lp-title{text-align:center; font-weight:700; text-decoration:underline; margin:0 0 4px;}
+.letter-paper .lp-sub{text-align:center; font-size:12px; margin:0 0 20px; font-family:'IBM Plex Sans', sans-serif; color:#5A6478;}
+.letter-paper table{width:100%; border-collapse:collapse; margin:14px 0; font-size:12.8px;}
+.letter-paper table td, .letter-paper table th{border:1px solid #B9C0CE; padding:6px 9px; text-align:left; vertical-align:top;}
+.letter-paper table th{background:var(--paper-2); font-family:'IBM Plex Sans', sans-serif; font-size:12px;}
+.letter-paper .lp-sign{margin-top:36px; display:flex; justify-content:flex-end;}
+.letter-paper .lp-sign-block{text-align:center; font-size:13px;}
+.letter-paper .lp-sign-block .gap{height:56px;}
+.modal-actions{display:flex; gap:10px; padding:14px 22px; border-top:1px solid var(--line); flex-wrap:wrap;}
+.letter-note{background:#FBF1E4; border:1px solid #E6C58E; font-size:13px; color:#4D3800; padding:12px 14px; margin:0 22px 16px; border-radius:6px; font-family:'IBM Plex Sans', sans-serif; line-height:1.5;}

@@ -1,0 +1,5 @@
+/* Keep content readable without JavaScript; GSAP adds the brief panel motion. */
+.gsap-hidden {
+  opacity: 1;
+  transform: none;
+}

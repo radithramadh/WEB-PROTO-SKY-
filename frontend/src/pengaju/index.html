@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Usul Satyalancana Karya Satya 2026: ATR/BPN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="pengaju.css">
+<link rel="stylesheet" href="hero/hero.css">
+<link rel="stylesheet" href="syarat/syarat.css">
+<link rel="stylesheet" href="dokumen/dokumen.css">
+<link rel="stylesheet" href="formulir/formulir.css">
+<link rel="stylesheet" href="surat/surat.css">
+<link rel="stylesheet" href="portal/portal.css">
+<link rel="stylesheet" href="kontak/kontak.css">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Lewati ke konten</a>
+
+<header class="site">
+  <div class="site-inner">
+    <a class="brand" href="#hero" aria-label="Kembali ke awal portal Satyalancana Karya Satya">
+      <div class="brand-mark">ATR</div>
+      <div class="brand-text">
+        <div class="k1">Kementerian ATR/BPN</div>
+      </div>
+    </a>
+    <nav class="top" aria-label="Navigasi utama">
+      <a href="#syarat">Syarat</a>
+      <a href="#dokumen">Dokumen</a>
+      <a href="#pengajuan">Formulir</a>
+      <a href="#surat">Pratinjau surat</a>
+      <a href="#portal">Portal integrasi</a>
+      <a href="#kontak">Pengiriman</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="switch-role" id="switchToGate">Ganti peran</button>
+      <a href="#pengajuan" class="header-form-cta">Isi formulir</a>
+      <button type="button" class="burger" id="mobileMenuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Navigasi bagian" aria-hidden="true" inert>
+    <a href="#syarat">Syarat</a>
+    <a href="#dokumen">Dokumen</a>
+    <a href="#pengajuan">Formulir</a>
+    <a href="#surat">Pratinjau surat</a>
+    <a href="#portal">Portal integrasi</a>
+    <a href="#kontak">Pengiriman</a>
+  </nav>
+</header>
+
+<main id="main-content" tabindex="-1">
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>Satyalancana Karya Satya, untuk pengabdian yang tak terputus</h1>
+      <p class="lead">Sesuai Pasal 3 UU No. 20 Tahun 2009, tanda kehormatan ini diberikan kepada Pegawai Negeri Sipil di lingkungan ATR/BPN yang telah mengabdi dengan kesetiaan, kecakapan, dan disiplin selama 10, 20, atau 30 tahun secara terus-menerus. Halaman ini membantu unit kerja menyiapkan data usulan sebelum berkas dikirim.</p>
+      <div class="hero-ctas">
+        <a href="#pengajuan" class="btn btn-gold">Mulai formulir pendataan</a>
+        <a href="#syarat" class="btn btn-outline">Lihat syarat masa kerja</a>
+      </div>
+    </div>
+    <div class="countdown-card">
+      <p class="cd-label">Batas akhir pengiriman berkas fisik &amp; digital</p>
+      <p class="cd-date" id="cdDate">Memuat tanggal...</p>
+      <div class="cd-row" id="cdRow">
+        <div class="cd-unit"><div class="cd-num" id="cdD">--</div><div class="cd-unit-label">Hari</div></div>
+        <div class="cd-unit"><div class="cd-num" id="cdH">--</div><div class="cd-unit-label">Jam</div></div>
+        <div class="cd-unit"><div class="cd-num" id="cdM">--</div><div class="cd-unit-label">Menit</div></div>
+        <div class="cd-unit"><div class="cd-num" id="cdS">--</div><div class="cd-unit-label">Detik</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="syarat">
+  <div class="container">
+    <div class="section-head">
+      <h2>Syarat dan ketentuan masa kerja</h2>
+      <p>Periksa kategori masa pengabdian yang berlaku serta kondisi khusus yang dapat mengubah atau menangguhkan penghitungan masa kerja.</p>
+    </div>
+
+    <div class="tabbar" role="tablist" aria-label="Kategori persyaratan">
+      <button type="button" class="tabbtn active" id="tab-umum" role="tab" aria-selected="true" aria-controls="panel-umum" tabindex="0" data-tab="umum">Syarat Umum</button>
+      <button type="button" class="tabbtn" id="tab-khusus" role="tab" aria-selected="false" aria-controls="panel-khusus" tabindex="-1" data-tab="khusus">Aturan Khusus</button>
+      <button type="button" class="tabbtn" id="tab-presensi" role="tab" aria-selected="false" aria-controls="panel-presensi" tabindex="-1" data-tab="presensi">Syarat Presensi</button>
+    </div>
+
+    <div class="tabpanel active" id="panel-umum" role="tabpanel" aria-labelledby="tab-umum" aria-hidden="false" tabindex="0" data-panel="umum">
+      <div class="req-grid">
+        <div class="req-card"><div class="yrs">10 <span class="yrs-unit">tahun</span><span class="yrs-level" aria-label="Tingkat X">X</span></div><p>Pengabdian terus-menerus tanpa jeda selama sekurang-kurangnya 10 tahun.</p></div>
+        <div class="req-card"><div class="yrs">20 <span class="yrs-unit">tahun</span><span class="yrs-level" aria-label="Tingkat XX">XX</span></div><p>Pengabdian terus-menerus tanpa jeda selama sekurang-kurangnya 20 tahun.</p></div>
+        <div class="req-card"><div class="yrs">30 <span class="yrs-unit">tahun</span><span class="yrs-level" aria-label="Tingkat XXX">XXX</span></div><p>Pengabdian terus-menerus tanpa jeda selama sekurang-kurangnya 30 tahun.</p></div>
+      </div>
+      <div class="warn" style="margin-top:20px;">
+        <strong>Syarat umum dalam surat usulan 2026</strong>
+        <ul class="plain">
+          <li>Warga Negara Indonesia, atau orang yang berjuang di wilayah NKRI.</li>
+          <li>Memiliki integritas moral dan keteladanan, berjasa kepada bangsa dan negara, berkelakuan baik, serta setia kepada Pancasila, UUD 1945, negara, dan pemerintah.</li>
+          <li>Tidak pernah dipidana penjara berdasarkan putusan berkekuatan hukum tetap untuk tindak pidana yang diancam pidana penjara paling singkat 5 tahun.</li>
+        </ul>
+      </div>
+      <div class="warn">
+        <strong>Urutan dan periode masa kerja</strong>
+        <ul class="plain">
+          <li>Usulan 10, 20, dan 30 tahun diajukan berjenjang, tidak bersamaan dalam satu tahun. Jangan mengusulkan tingkat yang lebih rendah setelah pegawai memiliki tanda kehormatan tingkat lebih tinggi.</li>
+          <li>Untuk periode surat 2026, masa kerja dihitung sejak TMT CPNS sampai Maret 2026. Gunakan periode acuan pada surat edaran terbaru untuk siklus berikutnya.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tabpanel" id="panel-khusus" role="tabpanel" aria-labelledby="tab-khusus" tabindex="0" data-panel="khusus" aria-hidden="true">
+      <div class="accordion">
+        <div class="acc-item open">
+          <button type="button" class="acc-head" id="acc-head-nol" aria-expanded="true" aria-controls="acc-panel-nol"><span>Masa kerja dihitung 0 (nol) tahun</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-body" id="acc-panel-nol" role="region" aria-labelledby="acc-head-nol" aria-hidden="false">
+            <div class="acc-body-inner">
+              <p style="margin:0; font-size:14px; color:#3A4658; line-height:1.6;">Aturan perhitungan masa kerja terkait hukuman disiplin:</p>
+              <div class="warn"><strong>Hukuman disiplin sedang atau berat.</strong> Masa kerja untuk penghitungan tanda kehormatan menjadi 0 sejak hukuman selesai dijalankan.</div>
+              <div class="warn"><strong>Hukuman disiplin ringan.</strong> Usulan baru dapat diajukan satu tahun setelah hukuman selesai. Jika hukuman ringan dijatuhkan dua kali atau lebih, masa kerja dihitung 0 sejak hukuman selesai dijalankan.</div>
+              <div class="warn"><strong>Cuti di Luar Tanggungan Negara (CLTN).</strong> Lama cuti tidak dihitung sebagai masa kerja. Surat 2026 menyebut masa kerja untuk penghitungan tanda kehormatan selanjutnya menjadi 0 tahun.</div>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button type="button" class="acc-head" id="acc-head-tangguh" aria-expanded="false" aria-controls="acc-panel-tangguh"><span>Penangguhan usulan</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-body" id="acc-panel-tangguh" role="region" aria-labelledby="acc-head-tangguh" aria-hidden="true">
+            <div class="acc-body-inner">
+              <div class="warn"><strong>Sedang menjalani tugas belajar.</strong> Masa tugas belajar tetap dihitung sebagai masa kerja, tetapi usulan ditangguhkan sampai tugas belajar selesai.</div>
+              <div class="warn" style="margin-top:8px;"><strong>Sedang dalam proses pemeriksaan Inspektorat Jenderal.</strong> Usulan ditangguhkan hingga proses pemeriksaan selesai dan status kepegawaian jelas.</div>
+              <div class="warn" style="margin-top:8px;"><strong>Audit, kasus, atau rekomendasi hukuman disiplin dalam LHP.</strong> Usulan ditangguhkan jika pelanggaran terbukti. Jika tidak terbukti, sertakan rekomendasi Inspektorat Jenderal paling lambat 30 hari sebelum usulan disampaikan unit kerja.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabpanel" id="panel-presensi" role="tabpanel" aria-labelledby="tab-presensi" tabindex="0" data-panel="presensi" aria-hidden="true">
+      <div class="warn">
+        <strong>Ketentuan kehadiran dua tahun terakhir.</strong>
+        <ul class="plain" style="margin-top:8px;">
+          <li>Tidak pernah bolos (tanpa keterangan) lebih dari 3 hari.</li>
+          <li>Akumulasi keterlambatan masuk atau pulang cepat tidak melebihi 112,5 jam dalam 2 tahun terakhir.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="dokumen">
+  <div class="container">
+    <div class="section-head">
+      <h2>Panduan kelengkapan dokumen</h2>
+      <p>Siapkan dokumen berikut. Seluruh data pegawai diisi melalui satu formulir.</p>
+    </div>
+    <div class="doc-grid" id="docGrid"></div>
+    <div class="doc-actions"><a href="#pengajuan" class="btn btn-gold">Mulai isi formulir</a></div>
+  </div>
+</section>
+
+<section id="formulir">
+  <div class="container">
+    <div class="form-launch-tile">
+      <div>
+        <h2>Formulir pendataan</h2>
+        <p>Mulai dari Data Pribadi, lanjut ke Pangkat &amp; Jabatan, Rekam Jejak, lalu Ringkasan. Draf tersimpan otomatis saat Anda mengisi.</p>
+      </div>
+    </div>
+
+    <div class="inline-form-content" id="pengajuan">
+      <div class="progress-wrap">
+        <span class="progress-pct" id="progressPct">0%</span>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <span class="status-badge draft" id="submissionStatus" aria-live="polite">Draf: belum dikirim</span>
+        <span class="save-msg" id="saveMsg" role="status" aria-live="polite">Tersimpan</span>
+        <div class="progress-note" id="progressNote">Kelengkapan data formulir. Ini bukan status verifikasi usulan.</div>
+      </div>
+      <form id="mainForm" autocomplete="off">
+      <div class="form-card" data-card="pegawai">
+        <div class="form-card-head">
+          <h3><button type="button" class="form-card-toggle" aria-expanded="true" aria-controls="fields-pegawai" disabled>Data DRH pegawai yang diusulkan<span class="form-card-chevron" aria-hidden="true">⌄</span></button></h3>
+          <span class="status-dot" data-dot="pegawai" aria-hidden="true"></span>
+        </div>
+        <div class="form-card-body" id="fields-pegawai">
+          <div class="field"><label for="f_nama">Nama lengkap</label><input id="f_nama" data-field="pegawai" type="text" maxlength="200" placeholder="Nama sesuai KTP"></div>
+          <div class="field"><label for="f_tempat_lahir">Tempat lahir</label><input id="f_tempat_lahir" data-field="pegawai" type="text" maxlength="200" placeholder="Kota/kabupaten tempat lahir"></div>
+          <div class="field"><label for="f_tgllahir">Tanggal lahir</label><input id="f_tgllahir" data-field="pegawai" type="date"></div>
+          <div class="field"><label for="f_nip">NIP</label><input id="f_nip" data-field="pegawai" type="text" maxlength="18" placeholder="18 digit NIP" inputmode="numeric"></div>
+          <div class="field"><label for="f_nip_lama">NIP lama <span class="field-note">(jika ada)</span></label><input id="f_nip_lama" data-field="pegawai" data-optional="true" type="text" maxlength="18" placeholder="NIP lama bila tersedia" inputmode="numeric"></div>
+          <div class="field"><label for="f_pendidikan">Pendidikan terakhir</label><select id="f_pendidikan" data-field="pegawai"><option value="">Pilih pendidikan</option><option>SD</option><option>SMP</option><option>SMA</option><option>D3</option><option>S1</option><option>S2</option><option>S3</option></select></div>
+          <div class="field"><label for="f_jurusan">Jurusan</label><input id="f_jurusan" data-field="pegawai" type="text" maxlength="200" placeholder="Contoh: Manajemen"></div>
+        </div>
+      </div>
+
+      <div class="form-card" data-card="pangkat">
+        <div class="form-card-head">
+          <h3><button type="button" class="form-card-toggle" aria-expanded="true" aria-controls="fields-pangkat" disabled>Pangkat, jabatan, dan TMT<span class="form-card-chevron" aria-hidden="true">⌄</span></button></h3>
+          <span class="status-dot" data-dot="pangkat" aria-hidden="true"></span>
+        </div>
+        <div class="form-card-body" id="fields-pangkat">
+          <div class="field"><label for="f_pangkat">Pangkat</label><input id="f_pangkat" data-field="pangkat" type="text" placeholder="Contoh: Penata Tk. I"></div>
+          <div class="field"><label for="f_golongan_ruang">Golongan ruang</label><select id="f_golongan_ruang" data-field="pangkat"><option value="">Pilih golongan</option><option>I/a</option><option>I/b</option><option>I/c</option><option>I/d</option><option>II/a</option><option>II/b</option><option>II/c</option><option>II/d</option><option>III/a</option><option>III/b</option><option>III/c</option><option>III/d</option><option>IV/a</option><option>IV/b</option><option>IV/c</option><option>IV/d</option><option>IV/e</option></select></div>
+          <div class="field"><label for="f_pangkat_tmt">TMT pangkat/golongan</label><input id="f_pangkat_tmt" data-field="pangkat" type="date"></div>
+          <div class="field"><label for="f_jabatan_terakhir">Nama jabatan terakhir</label><input id="f_jabatan_terakhir" data-field="pangkat" type="text" placeholder="Contoh: Kepala Seksi"></div>
+          <div class="field"><label for="f_jabatan_tmt">TMT jabatan terakhir</label><input id="f_jabatan_tmt" data-field="pangkat" type="date"></div>
+          <div class="field"><label>Jenis kelamin</label><input id="f_jenis_kelamin" data-field="pegawai" type="hidden"><div class="choice-group"><label><input type="radio" name="f_jenis_kelamin" value="Pria"> Pria</label><label><input type="radio" name="f_jenis_kelamin" value="Wanita"> Wanita</label></div></div>
+        </div>
+      </div>
+
+      <div class="form-card" data-card="lampiran">
+        <div class="form-card-head">
+          <h3><button type="button" class="form-card-toggle" aria-expanded="true" aria-controls="fields-lampiran" disabled>Lampiran berkas pendukung<span class="form-card-chevron" aria-hidden="true">⌄</span></button></h3>
+          <span class="status-dot" data-dot="lampiran" aria-hidden="true"></span>
+        </div>
+        <div class="form-card-body" id="fields-lampiran">
+          <div class="field"><label for="f_ijazah_file">Ijazah terakhir</label><div class="file-upload"><input id="f_ijazah_file" data-field="lampiran" type="file" accept=".pdf,.jpg,.jpeg"><span class="file-status" data-file-status="f_ijazah_file">Belum ada file</span></div></div>
+          <div class="field"><label for="f_sk_cpns_file">SK CPNS</label><div class="file-upload"><input id="f_sk_cpns_file" data-field="lampiran" type="file" accept=".pdf"><span class="file-status" data-file-status="f_sk_cpns_file">Belum ada file</span></div></div>
+          <div class="field"><label for="f_sk_cpns_tmt">TMT SK CPNS</label><input id="f_sk_cpns_tmt" data-field="lampiran" type="date"></div>
+          <div class="field"><label for="f_sk_pangkat_file">SK pangkat</label><div class="file-upload"><input id="f_sk_pangkat_file" data-field="lampiran" type="file" accept=".pdf"><span class="file-status" data-file-status="f_sk_pangkat_file">Belum ada file</span></div></div>
+          <div class="field"><label for="f_sk_jabatan_file">SK jabatan</label><div class="file-upload"><input id="f_sk_jabatan_file" data-field="lampiran" type="file" accept=".pdf"><span class="file-status" data-file-status="f_sk_jabatan_file">Belum ada file</span></div></div>
+        </div>
+      </div>
+
+      <div class="form-card" data-card="rekam-jejak">
+        <div class="form-card-head"><h3><button type="button" class="form-card-toggle" aria-expanded="true" aria-controls="fields-rekam-jejak" disabled>Catatan rekam jejak<span class="form-card-chevron" aria-hidden="true">⌄</span></button></h3><span class="status-dot" data-dot="rekam-jejak" aria-hidden="true"></span></div>
+        <div class="form-card-body" id="fields-rekam-jejak">
+          <div class="field field-wide"><label for="f_keppres_lama">Tanda kehormatan yang sudah dimiliki</label><textarea id="f_keppres_lama" data-field="rekam-jejak" maxlength="1000" placeholder="Nomor dan tanggal Keppres"></textarea></div>
+          <div class="field field-wide"><label for="f_hukuman_disiplin">Hukuman disiplin</label><textarea id="f_hukuman_disiplin" data-field="rekam-jejak" maxlength="1000" placeholder="Jenis, nomor, TMT dijatuhi hukuman sampai selesai"></textarea></div>
+          <div class="field field-wide"><label for="f_cltn">CLTN (Cuti di Luar Tanggungan Negara)</label><textarea id="f_cltn" data-field="rekam-jejak" maxlength="1000" placeholder="Nomor dan TMT CLTN sampai selesai"></textarea></div>
+        </div>
+      </div>
+      <div class="form-actions">
+        <button type="button" class="btn btn-gold" id="btnSubmit">Kirim usulan ke admin</button>
+        <button type="button" class="btn btn-navy" id="btnSave">Simpan draf</button>
+        <button type="button" class="btn btn-outline" id="btnExport">Unduh ringkasan</button>
+        <button type="button" class="btn btn-outline" id="btnReset" style="border-color:#C24A3B; color:#B5402F;">Kosongkan formulir</button>
+      </div>
+      <p id="formHint" role="status" aria-live="polite" style="font-size:13px; color:#536074; margin:10px 0 0;"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="surat">
+  <div class="container">
+    <div class="section-head">
+      <h2>Pratinjau surat dari data formulir</h2>
+      <p>Data pada formulir otomatis mengisi bagian bertanda kurung pada lampiran berikut, sehingga draf surat dapat langsung ditinjau dan dicetak.</p>
+    </div>
+    <div class="letter-preview-layout">
+      <div class="letter-options" role="tablist" aria-label="Pilihan lampiran" aria-orientation="vertical">
+        <button type="button" class="letter-option active" id="letter-tab-drh" role="tab" aria-selected="true" aria-controls="letterPaper" tabindex="0" data-letter="drh">
+          <span class="letter-option-title">Lampiran I: Daftar Riwayat Hidup</span>
+          <span class="letter-option-desc">DRH ringkas berisi data pribadi dan riwayat jabatan pegawai yang diusulkan.</span>
+        </button>
+        <button type="button" class="letter-option" id="letter-tab-usulan" role="tab" aria-selected="false" aria-controls="letterPaper" tabindex="-1" data-letter="usulan">
+          <span class="letter-option-title">Lampiran II: Usulan &amp; Rekapitulasi</span>
+          <span class="letter-option-desc">Surat pengantar usulan dari unit kerja, dengan tabel rekap nama yang diusulkan.</span>
+        </button>
+        <button type="button" class="letter-option" id="letter-tab-ba" role="tab" aria-selected="false" aria-controls="letterPaper" tabindex="-1" data-letter="ba">
+          <span class="letter-option-title">Lampiran III: Berita Acara Tim Peneliti</span>
+          <span class="letter-option-desc">Berita acara hasil rapat yang mencatat persetujuan Tim Peneliti di tingkat kantor.</span>
+        </button>
+        <button type="button" class="letter-option" id="letter-tab-kedua" role="tab" aria-selected="false" aria-controls="letterPaper" tabindex="-1" data-letter="kedua">
+          <span class="letter-option-title">Lampiran IV: Permohonan Penerbitan Kedua</span>
+          <span class="letter-option-desc">Hanya berlaku bila piagam sebelumnya hilang; dilengkapi rujukan surat Kepolisian.</span>
+        </button>
+      </div>
+      <div class="letter-preview-panel" id="letterPaper" role="tabpanel" aria-labelledby="letter-tab-drh" tabindex="0">
+        <div class="letter-note">Ini contoh format hasil olahan sistem, berdasarkan kerangka pada panduan usulan. Contoh ini belum diverifikasi sebagai spesimen resmi. Periksa kembali dengan format resmi terbaru sebelum digunakan.</div>
+        <div class="letter-paper" id="letterPaperContent"></div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="letterDownload">Unduh Lampiran I (.docx)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portal">
+  <div class="container">
+    <div class="section-head">
+      <h2>Portal integrasi sistem</h2>
+      <p>Setelah data lengkap, admin unit kerja mengunggah dokumen resmi melalui portal kepegawaian berikut.</p>
+    </div>
+    <div class="portal-grid">
+      <div class="portal-card">
+        <h3>Modul Tata Naskah Kepegawaian (Dossier)</h3>
+        <p>Unggah berkas digital pegawai ke dossier kepegawaian SIMPEG ATR/BPN.</p>
+        <a class="btn btn-gold" href="https://simpeg.atrbpn.go.id/" target="_blank" rel="noopener noreferrer">Buka SIMPEG</a>
+      </div>
+      <div class="portal-card">
+        <h3>Menu Layanan Peremajaan</h3>
+        <p>Perbarui data kepegawaian melalui SIASN sebelum usulan diteruskan ke tingkat berikutnya.</p>
+        <a class="btn btn-gold" href="https://siasn-instansi.bkn.go.id/" target="_blank" rel="noopener noreferrer">Buka SIASN</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="kontak">
+  <div class="container">
+    <div class="section-head">
+      <h2>Struktur berkas, pengiriman, dan alur verifikasi</h2>
+      <p>Susun flashdisk sesuai struktur berikut, lalu kirim berkas fisik dan salinan digital sesuai rute masing-masing.</p>
+    </div>
+
+    <div class="two-col">
+      <ul class="tree" aria-label="Contoh struktur folder flashdisk">
+        <li class="lvl1">Nama Folder Satker
+          <ul>
+            <li class="lvl2">Satyalancana 10 Tahun
+              <ul><li class="lvl3">File_PDF_Pegawai_A.pdf (maks. 1 MB)</li><li class="lvl3">File_PDF_Pegawai_B.pdf (maks. 1 MB)</li></ul>
+            </li>
+            <li class="lvl2">Satyalancana 20 Tahun
+              <ul><li class="lvl3">File_PDF_Pegawai_C.pdf (maks. 1 MB)</li></ul>
+            </li>
+            <li class="lvl2">Satyalancana 30 Tahun
+              <ul><li class="lvl3">File_PDF_Pegawai_D.pdf (maks. 1 MB)</li></ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="contact-box">
+        <div class="block">
+          <h3>Berkas fisik</h3>
+          <p>Dikirim kepada Sekretaris Jenderal c.q. Kepala Biro Sumber Daya Manusia, Kementerian ATR/BPN, Jakarta Selatan.</p>
+        </div>
+        <div class="block">
+          <h3>Salinan digital</h3>
+          <p>Dikirim melalui surel ke <strong>kinerja.atrbpn@gmail.com</strong>, mengikuti struktur folder di samping.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-top:44px;">
+      <h2>Alur verifikasi usulan</h2>
+      <p>Usulan dinilai secara berjenjang oleh Tim Peneliti sebelum diteruskan ke tingkat berikutnya.</p>
+    </div>
+    <div class="wbs">
+      <div class="wbs-step"><h3>Kantor Pertanahan</h3><p>Tim Peneliti tingkat kantor memeriksa kelengkapan dan validitas data awal.</p></div>
+      <div class="wbs-arrow">→</div>
+      <div class="wbs-step"><h3>Kantor Wilayah</h3><p>Rekapitulasi usulan dari seluruh kantor pertanahan diverifikasi ulang di tingkat provinsi.</p></div>
+      <div class="wbs-arrow">→</div>
+      <div class="wbs-step"><h3>Kementerian</h3><p>Biro Sumber Daya Manusia menetapkan usulan final untuk diteruskan ke proses penganugerahan.</p></div>
+    </div>
+  </div>
+</section>
+
+ </main>
+
+<footer class="site">
+  <div class="container">
+    <span>Usul Tanda Kehormatan Satyalancana Karya Satya. Tahun 2026</span>
+    <span>Kementerian ATR/BPN</span>
+  </div>
+</footer>
+
+<script src="../shared/capabilities.js"></script>
+<script src="../shared/summary.js"></script>
+<script src="hero/hero.js"></script>
+<script src="syarat/syarat.js"></script>
+<script src="dokumen/dokumen.js"></script>
+<script src="formulir/formulir.js"></script>
+<script src="surat/surat.js"></script>
+<script src="pengaju.js"></script>
+<script src="mobile.js"></script>
+</body>
+</html>

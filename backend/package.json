@@ -1,0 +1,25 @@
+{
+  "name": "satyalancana-portal-backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "REST API for the Satyalancana Karya Satya portal with MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "docx": "^9.5.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.13.0",
+    "multer": "^2.4.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
+  }
+}

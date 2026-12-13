@@ -1,0 +1,86 @@
+/* ============ Design tokens & resets shared by every page ============ */
+:root{
+  /* Color balance: 60% white surfaces, 30% navy structure, 10% gold accents. */
+  --navy:#081A4C;
+  --navy-deep:#06143B;
+  --navy-light:#17336F;
+  --paper:#FFFFFF;
+  --paper-2:#F2F5F9;
+  --paper-white:#FFFFFF;
+  --ink:#1B2430;
+  --ink-muted:#5A6478;
+  --ink-subtle:#626B7A;
+  --gold:#FDC115;
+  --gold-hover:#E7AD0B;
+  --gold-deep:#76550A;
+  --gold-light:#FFF1BD;
+  --green:#3F760F;
+  --green-light:#EFF7E2;
+  --green-mark:#81C421;
+  --rust:#B94003;
+  --red:#C24A3B;
+  --red-light:#FDECEA;
+  --skyblue:#3E7EB7;
+  --brown:#B94003;
+  --line: rgba(8,26,76,0.14);
+  --text-caption: 0.8125rem;
+  --text-control: 0.875rem;
+  --text-body: 1rem;
+  --text-lead: 1.125rem;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing:border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth; scroll-padding-top: calc(84px + env(safe-area-inset-top, 0px));}
+html,body{height:100%;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'IBM Plex Sans', system-ui, sans-serif;
+  font-size:var(--text-body);
+  line-height:1.6;
+}
+h1,h2,h3,.serif{font-family:'Newsreader', Georgia, serif;}
+.container{max-width:1080px; margin:0 auto; padding:0 24px;}
+a{color:inherit;}
+img{max-width:100%;}
+button{font-family:inherit;}
+
+/* buttons — used on every page */
+.btn{
+  display:inline-flex; align-items:center; gap:8px; border-radius:11px;
+  padding:12px 22px; font-size:var(--text-control); font-weight:700; text-decoration:none; min-height:44px;
+  border:1px solid transparent; cursor:pointer; transition:transform .15s ease, box-shadow .15s ease, filter .15s ease;
+}
+.btn:active{transform:scale(.97);}
+.btn-gold{background:var(--gold); color:var(--navy-deep); box-shadow:0 2px 4px rgba(8,26,76,.12);}
+.btn-gold:hover{background:var(--gold-hover); box-shadow:0 4px 8px rgba(8,26,76,.16);}
+.btn-outline{background:#fff; color:var(--navy); border-color:rgba(8,26,76,0.16);}
+.btn-outline:hover{border-color:var(--navy); background:rgba(8,26,76,0.04);}
+.btn-navy{background:var(--navy); color:#fff; box-shadow:0 2px 5px rgba(8,26,76,.16);}
+.btn-navy:hover{background:#17336F;}
+.btn-sm{padding:9px 16px; font-size:var(--text-caption);}
+
+/* the "Ganti peran" pill — used on the pengaju header and the admin dashboard header */
+.switch-role{
+  font-size:12.5px; font-weight:600; color:#D9E1EC; background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.22); border-radius:20px; padding:7px 14px; cursor:pointer;
+  white-space:nowrap;
+}
+.switch-role:hover{background:rgba(255,255,255,0.16); color:#fff;}
+
+/* status pill — used by the formulir section and the admin table */
+.status-badge{font-size:12px; font-weight:700; padding:5px 12px; border-radius:20px; white-space:nowrap;}
+.status-badge.draft{background:#EFEFEF; color:#4F5B6B;}
+.status-badge.submitted{background:var(--green-light); color:var(--green);}
+
+.visually-hidden{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0);}
+:focus-visible{outline:2px solid var(--skyblue); outline-offset:2px;}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important;}
+}

@@ -1,0 +1,57 @@
+/* Page shell for the pengaju (public) site: header, section rhythm, footer.
+   Each section's own visuals live in its own folder's CSS file. */
+.skip-link{position:fixed; z-index:1000; top:8px; left:8px; padding:10px 14px; background:var(--navy-deep); color:#fff; border-radius:4px; transform:translateY(-150%); transition:transform .18s ease;}
+.skip-link:focus-visible{transform:translateY(0);}
+header.site{
+  position:sticky; top:0; z-index:40;
+  background:rgba(8,26,76,0.85);
+  backdrop-filter:blur(14px) saturate(140%);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  padding-top: env(safe-area-inset-top, 0px);
+  border-bottom:1px solid rgba(253,193,21,0.35);
+}
+.site-inner{width:100%; max-width:none; height:56px; display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; padding:0 24px; margin:0; gap:clamp(12px,1.8vw,24px);}
+.brand{display:flex; align-items:center; gap:12px; color:#fff; text-decoration:none;}
+.brand-mark{
+  width:38px; height:38px; border-radius:11px;
+  background:var(--navy);
+  border:1.5px solid var(--gold);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Newsreader', serif; font-weight:700; font-size:13px; color:#FFFFFF;
+  flex-shrink:0;
+}
+.brand-text{line-height:1.15; white-space:nowrap;}
+.brand-text .k1{font-size:12px; letter-spacing:.02em; color:#D9E1EC;}
+nav.top{display:flex; align-items:center; justify-content:center; gap:clamp(0px,.5vw,8px); font-size:13px; white-space:nowrap;}
+nav.top a{text-decoration:none; display:inline-flex; min-height:44px; align-items:center; padding:8px clamp(6px,.7vw,11px); border-radius:6px; color:#D9E1EC; font-weight:600; transition:background .15s, color .15s;}
+nav.top a:hover{background:rgba(255,255,255,0.1); color:#fff;}
+.header-actions{display:flex; align-items:center; justify-content:flex-end; gap:8px;}
+.header-form-cta{display:inline-flex; flex:0 0 auto; align-items:center; justify-content:center; min-height:44px; padding:10px 16px; border-radius:9999px; background:var(--gold); color:var(--navy); font-size:13px; font-weight:700; text-decoration:none; white-space:nowrap;}
+
+/* mobile hamburger + dropdown menu (hidden at desktop widths) */
+.burger{display:none; flex-direction:column; gap:4px; width:44px; height:44px; align-items:center; justify-content:center; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.16); border-radius:8px; cursor:pointer;}
+.burger span{width:16px; height:2px; background:#fff; border-radius:2px; transition:transform .2s ease, opacity .2s ease;}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.mobile-menu{display:none; max-height:0; overflow:hidden; background:var(--navy-deep); transition:max-height .2s ease, padding .2s ease; border-bottom:1px solid rgba(253,193,21,0.25);}
+.mobile-menu.open{max-height:440px;}
+.mobile-menu a{display:flex; align-items:center; justify-content:flex-start; min-height:48px; padding:10px 12px; font-size:14px; line-height:1.25; font-weight:600; color:#E4E9F1; text-decoration:none; border:1px solid rgba(255,255,255,.12); border-radius:8px; background:rgba(255,255,255,.04);}
+.mobile-menu a:active{background:rgba(255,255,255,0.05);}
+.site :is(a,button):focus-visible{outline:3px solid var(--gold); outline-offset:2px;}
+
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top, 0px));}
+.form-anchor{display:block; height:0;}
+
+.eyebrow-plain{display:inline-flex; color:var(--brown); font-size:12.5px; font-weight:700; letter-spacing:.02em; margin:0 0 12px; padding:8px 12px; background:rgba(138,90,43,0.08); border-radius:8px;}
+section{padding:56px 0;}
+section.alt{background:var(--paper-2);}
+.section-head{margin-bottom:30px; max-width:62ch;}
+.section-head .kicker{display:block; font-size:12px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; color:var(--skyblue); margin-bottom:8px;}
+.section-head h2{font-size:clamp(22px,2.8vw,28px); color:var(--navy); margin:0 0 8px;}
+.section-head p{color:#4A5567; font-size:15px; line-height:1.6; margin:0;}
+.switch-role{font-size:12.5px; font-weight:700; color:#D9E1EC; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18); border-radius:20px; padding:8px 16px; min-height:44px; cursor:pointer; white-space:nowrap; transition:background .15s, color .15s;}
+.switch-role:hover{background:rgba(255,255,255,0.12); color:#fff;}
+
+footer.site{background:var(--navy-deep); color:#9FB0C8; padding:34px 0; margin-top:20px;}
+footer.site .container{display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center; font-size:12.8px;}

@@ -1,0 +1,406 @@
+/* ================================================================
+   mobile.css — additive mobile layout optimisations for the
+   pengaju page.  Breakpoint: max-width 719px.
+   Colour palette, form logic, autosave and JS module internals
+   are never changed here — display/layout only.
+   ================================================================ */
+
+/* ---------------------------------------------------------------
+   1. Navigation — collapse the full row before links crowd.
+--------------------------------------------------------------- */
+@media (max-width: 1080px) {
+  .site-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    padding-inline: 20px;
+  }
+
+  .site-inner > nav.top,
+  .header-actions > .switch-role {
+    display: none;
+  }
+
+  .header-form-cta { margin-left: auto; }
+  .site-inner .burger { display: flex; }
+
+  .mobile-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 0 16px;
+  }
+
+  .mobile-menu.open { padding-block: 12px 16px; }
+
+  .mobile-menu .switch-role-row {
+    grid-column: 1 / -1;
+    min-height: 48px;
+    padding: 10px 12px;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 8px;
+    background: rgba(255,255,255,.04);
+  }
+}
+
+@media (max-width: 860px) {
+  .site-inner {
+    gap: 8px;
+    padding: 0 16px;
+  }
+
+  .mobile-menu.open {
+    max-height: calc(100dvh - 64px - env(safe-area-inset-top, 0px));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .mobile-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    z-index: 41;
+  }
+
+  .letter-preview-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .letter-options {
+    flex-direction: row;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .letter-options::-webkit-scrollbar {
+    display: none;
+  }
+
+  .letter-option {
+    flex: 0 0 220px;
+    border-right: 0;
+    border-bottom: 3px solid transparent;
+  }
+
+  .letter-option.active {
+    border-right-color: transparent;
+    border-bottom-color: var(--gold);
+  }
+
+  .letter-option-desc {
+    display: none;
+  }
+
+  .letter-paper {
+    padding: 20px 18px;
+    overflow-wrap: anywhere;
+  }
+
+  .letter-paper table {
+    table-layout: fixed;
+    width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-inner {
+    gap: 8px;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .header-actions { gap: 6px; }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-text .k1 {
+    font-size: 11px;
+  }
+
+  .header-form-cta {
+    min-height: 40px;
+    padding-right: 10px;
+    padding-left: 10px;
+    font-size: 12px;
+  }
+}
+
+/* ---------------------------------------------------------------
+   2.  Mobile menu — "Ganti peran" action row (rendered by mobile.js).
+--------------------------------------------------------------- */
+.mobile-menu .switch-role-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #E4E9F1;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: none;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  width: 100%;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  gap: 8px;
+}
+.mobile-menu .switch-role-row:active {
+  background: rgba(255, 255, 255, 0.05);
+}
+.mobile-menu .switch-role-row .sr-label {
+  flex: 1;
+}
+.mobile-menu .switch-role-row .sr-icon {
+  color: var(--gold);
+  font-size: 13px;
+}
+
+@media (max-width: 819px) {
+  .mobile-menu.open {
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+/* ---------------------------------------------------------------
+   3.  Tab bar — already has overflow-x:auto; ensure truly single-row.
+--------------------------------------------------------------- */
+@media (max-width: 719px) {
+  .tabbar {
+    width: 100%;
+    flex-wrap: nowrap;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .tabbtn {
+    flex: 0 0 auto;
+  }
+}
+
+/* ---------------------------------------------------------------
+   5.  Touch targets & typography
+--------------------------------------------------------------- */
+@media (max-width: 719px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .site-inner {
+    gap: 8px;
+    padding: 10px 16px;
+  }
+
+  .brand {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .brand-text .k2 {
+    font-size: 13px;
+  }
+
+  .head-right {
+    flex: 0 0 auto;
+  }
+
+  .hero-grid {
+    gap: 24px;
+    padding: 34px 0 30px;
+  }
+
+  .countdown-card {
+    padding: 18px 14px;
+  }
+
+  .cd-row {
+    gap: 6px;
+  }
+
+  .cd-unit {
+    min-width: 0;
+    padding: 10px 8px;
+  }
+
+  .cd-num {
+    font-size: 22px;
+  }
+
+  .cd-unit-label {
+    font-size: 12px;
+  }
+
+  /* Inputs, selects, textareas — 16px prevents iOS auto-zoom */
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px;
+    padding: 11px 13px;
+    min-height: 44px;
+  }
+
+  .field input[type="file"] {
+    font-size: 14px;
+    padding: 10px 12px;
+    min-height: 44px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 13px 20px;
+    min-height: 44px;
+  }
+  .btn-sm {
+    font-size: 13.5px;
+    padding: 11px 16px;
+    min-height: 44px;
+  }
+
+  .tabbtn {
+    font-size: 14px;
+    padding: 11px 20px;
+    min-height: 44px;
+  }
+
+  .acc-head {
+    font-size: 15px;
+    padding: 18px 20px;
+    min-height: 52px;
+  }
+
+  .form-card-head {
+    min-height: 52px;
+  }
+  .form-card-head h3 {
+    font-size: 16px;
+  }
+
+  .form-card-toggle { min-height: 44px; }
+
+  .field label {
+    font-size: 13.5px;
+  }
+
+  .section-head p,
+  .req-card p,
+  .doc-card p,
+  .letter-card p,
+  .portal-card p,
+  .wbs-step p {
+    font-size: 14px;
+  }
+
+  .choice-group label {
+    font-size: 14.5px;
+    min-height: 40px;
+  }
+  .choice-group input[type="radio"],
+  .choice-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* ---------------------------------------------------------------
+   6.  Single-column grids
+--------------------------------------------------------------- */
+@media (max-width: 719px) {
+  .req-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .letter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card-body {
+    grid-template-columns: 1fr;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .wbs {
+    flex-direction: column;
+  }
+  .wbs-arrow {
+    padding: 6px 0;
+    transform: rotate(90deg);
+    align-self: center;
+  }
+
+  /* Hero CTAs: stack vertically */
+  .hero-ctas {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+  .hero-ctas .btn {
+    text-align: center;
+    justify-content: center;
+  }
+
+  /* Progress wrap: tighten */
+  .progress-wrap {
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  /* Reduce section padding */
+  section {
+    padding: 32px 0;
+  }
+
+  /* Modal: full-width with safe-area padding */
+  .modal-box {
+    border-radius: 14px;
+  }
+  .modal-overlay {
+    padding: 16px 12px calc(16px + env(safe-area-inset-bottom, 0px));
+  }
+  .letter-paper {
+    padding: 20px 18px;
+    font-size: 12.5px;
+  }
+  .modal-actions {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 860px) {
+  .site-inner {
+    height: 56px;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-inner {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+}

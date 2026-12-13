@@ -1,0 +1,9 @@
+.doc-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px;}
+.doc-card{background:transparent; border:0; border-top:1px solid var(--line); border-radius:0; padding:18px 0 14px; display:flex; flex-direction:column; gap:10px; transition:border-color .2s ease, transform .2s ease;}
+.doc-card:hover{border-color:var(--navy); transform:translateY(-2px);}
+.doc-card h3{font-size:15.5px; margin:0; color:var(--navy);}
+.doc-card p{font-size:13.3px; color:#5A6478; margin:0; line-height:1.55; flex:1;}
+#dokumen .section-head{max-width:none;}
+#dokumen .section-head h2{font-size:clamp(24px,4vw,48px); white-space:nowrap;}
+.doc-actions{display:flex; justify-content:center; margin-top:32px;}
+@media(max-width:640px){#dokumen .section-head h2{font-size:clamp(24px,8vw,38px); white-space:normal;}}

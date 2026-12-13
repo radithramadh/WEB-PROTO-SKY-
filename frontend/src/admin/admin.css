@@ -1,0 +1,19 @@
+.dash-header{background:var(--navy); border-bottom:3px solid var(--gold); padding-top:env(safe-area-inset-top,0px);}
+.dash-header-inner{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:16px 24px; max-width:1200px; margin:0 auto;}
+.dash-header h1{color:#fff; font-size:17px; margin:0;}
+.dash-header .dash-sub{color:#AFC1DA; font-size:11.5px; margin-top:2px;}
+.dash-wrap{max-width:1200px; margin:0 auto; padding:30px 24px 60px;}
+.stat-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; margin-bottom:28px;}
+.stat-card{background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 18px;}
+.stat-card .num{font-family:'Source Serif 4', serif; font-size:26px; font-weight:700; color:var(--navy);}
+.stat-card .lbl{font-size:12px; color:#6A7488; margin-top:2px;}
+.admin-toolbar{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:18px;}
+.admin-toolbar input, .admin-toolbar select{border:1px solid #D3D8E2; border-radius:8px; padding:9px 12px; font-size:13.5px; font-family:inherit; background:#fff;}
+.admin-toolbar input{flex:1; min-width:180px;}
+.admin-empty{background:#fff; border:1px dashed var(--line); border-radius:12px; padding:30px; text-align:center; color:#8A93A5; font-size:14px;}
+table.admin-table{width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:13.5px; min-width:680px;}
+table.admin-table th{text-align:left; background:var(--paper-2); color:var(--navy); font-size:12px; text-transform:uppercase; letter-spacing:.02em; padding:10px 14px; border-bottom:1px solid var(--line);}
+table.admin-table td{padding:11px 14px; border-bottom:1px solid var(--line); color:#3A4658; vertical-align:top;}
+table.admin-table tr:last-child td{border-bottom:none;}
+table.admin-table tr.detail-row td{background:var(--paper); padding:14px; font-size:13px; line-height:1.7;}
+.row-toggle{background:none; border:1px solid var(--line); border-radius:6px; padding:5px 10px; font-size:12px; cursor:pointer; color:var(--navy);}
