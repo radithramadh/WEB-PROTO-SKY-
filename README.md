@@ -13,13 +13,6 @@ cd backend
 npm.cmd install
 npm.cmd start
 ```
-
-Configure `backend/.env` with your custom connection string if needed:
-```env
-MONGODB_URI=mongodb://127.0.0.1:27017/satyalancana
-MONGODB_DB_NAME=satyalancana
-```
-
 ### 2. Start the React Frontend (port 8000)
 
 In another terminal:
