@@ -1,0 +1,12 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^npm\\.cmd --version$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Push-Location backend; npm\\.cmd install; Pop-Location$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
